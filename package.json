@@ -1,0 +1,31 @@
+{
+  "name": "react-native-soap",
+  "version": "0.0.2",
+  "description": "Sexy 🕺 Onboarder with Authentication and Permissions for React Native 🤑",
+  "main": "index.js",
+  "directories": {
+    "example": "example"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jonovono/react-native-soap.git"
+  },
+  "keywords": [
+    "onboarder",
+    "react",
+    "native",
+    "react",
+    "auth",
+    "login",
+    "onboarding"
+  ],
+  "author": "Jordan Howlett <jordan@howlett.io>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jonovono/react-native-soap/issues"
+  },
+  "homepage": "https://github.com/Jonovono/react-native-soap#readme"
+}
